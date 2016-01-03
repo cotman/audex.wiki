@@ -1,6 +1,8 @@
 Welcome to the audex wiki!
 
-# Bing image search example (unfortunately php)
+## Bing image search example (unfortunately php)
+
+Inspiration for an alternative to the Google API - will require a Bing Dev Account ID.
 
 Purloined from http://stackoverflow.com/questions/10844463/bing-search-api-and-azure
 
@@ -24,10 +26,14 @@ Purloined from http://stackoverflow.com/questions/10844463/bing-search-api-and-a
         $response = json_decode($response);
 
         foreach( $response->d->results as $result ) {
-            $url = $result->MediaUrl;
+            $image = $result->MediaUrl;
+            $imageWidth = $result->Width;
+            $imageHeight = $result->Height;
             $thumbnail = $result->Thumbnail->MediaUrl;
+            $thumbnailWidth = $result->Thumbnail->Width;
+            $thumbnailHeight = $result->Thumbnail->Height;
 
-            echo "URL: $url\n";
-            echo "THUMBNAIL: $thumbnail\n";
+            echo "URL: $image $imageWidth x $imageHeight\n";
+            echo "THUMBNAIL: $thumbnail $thumbnailWidth x $thumbnailHeight\n";
         }
     ?>
