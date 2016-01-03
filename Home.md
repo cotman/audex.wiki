@@ -25,7 +25,9 @@ Purloined from http://stackoverflow.com/questions/10844463/bing-search-api-and-a
 
         foreach( $response->d->results as $result ) {
             $url = $result->MediaUrl;
+            $thumbnail = $result->Thumbnail->MediaUrl;
 
-            echo "$url\n";
+            echo "URL: $url\n";
+            echo "THUMBNAIL: $thumbnail\n";
         }
     ?>
