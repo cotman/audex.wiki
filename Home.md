@@ -1,6 +1,10 @@
 Welcome to the audex wiki!
 
-## Bing image search example (unfortunately php)
+### Build dependencies
+
+    apt-get install cmake libcdparanoia-dev kdemultimedia-dev libkf5kdelibs4support-dev kdelibs5-dev
+
+### Bing image search example (unfortunately php)
 
 Inspiration for an alternative to the Google API - will require a Bing Dev Account ID.
 
