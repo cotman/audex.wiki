@@ -4,23 +4,29 @@ Welcome to the audex wiki!
 
     apt-get install cmake libcdparanoia-dev kdemultimedia-dev libkf5kdelibs4support-dev kdelibs5-dev
 
+#### Future dev notes
+
+Make Bing search available to add extra results if an API key has been entered.
+
+However, always try and perform a Musicbrainz/coverartarchive image retrieval, with these results stuffed at the stuart.
+
 ### Musicbrainz and coverartarchive image retrieval examples
 
 #### Get the "release-group id" from musicbrainz
 
-    curl -L http://www.musicbrainz.org/ws/2/release/?query=artist:queen+release:jazz | tidy -i -xml | grep "release id"
+    curl -L http://www.musicbrainz.org/ws/2/release/?query=artist:<artist>+release:<album>
 
-The will return lots of stuff, but importantly 0 or more of the following:
+The will return lots of stuff, but importantly 0 or more of the following bits:
 
     <release-group id="9c20e0b0-1a9b-32a8-8402-e8dfb2f9b42a" type="Album">
         <primary-type>Album</primary-type>
     </release-group>
 
-Get a list of all of the "release-group" ids where the type is "Album".
+Get a unique list of all of the "release-group" ids where the type is "Album".
 
-#### Get some cover art urls from the coverartarchive:
+#### Get some cover art urls from the coverartarchive
 
-For the one that occurs most often:
+Iterate over all "release-group" ids:
 
     curl -L http://coverartarchive.org/release-group/<release-group-id>
 
