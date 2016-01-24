@@ -23,7 +23,7 @@ However, always try and perform a Musicbrainz/coverartarchive image retrieval, w
 
 ###### Musicbrainz and coverartarchive image retrieval examples
 
-####### Get the "release-group id" from musicbrainz based on artist and album:
+_Get the "release-group id" from musicbrainz based on artist and album:_
 
     curl -L http://www.musicbrainz.org/ws/2/release/?query=artist:<artist>+release:<album>
 
@@ -35,7 +35,7 @@ The will return lots of stuff, but importantly 0 or more of the following bits:
 
 Get a unique list of all of the "release-group" ids where the type is "Album".
 
-####### Get some cover art urls from the coverartarchive
+_Get some cover art urls from the coverartarchive_
 
 Iterate over all "release-group" ids:
 
