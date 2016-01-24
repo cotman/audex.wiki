@@ -2,7 +2,7 @@ Welcome to the audex wiki!
 
 ### Build dependencies
 
-    apt-get install cmake libcdparanoia-dev kdemultimedia-dev libkf5kdelibs4support-dev kdelibs5-dev
+    sudo apt-get install cmake libcdparanoia-dev kdemultimedia-dev libkf5kdelibs4support-dev kdelibs5-dev
 
 Build is then per-original Audex wiki:
 
