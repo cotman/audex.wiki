@@ -19,7 +19,7 @@ For reference, the default configuration will build and debug great within KDeve
 
 Make Bing search available to add extra results if an API key has been entered.
 
-However, always try and perform a Musicbrainz/coverartarchive image retrieval, with these results stuffed at the sturt.
+However, always try and perform a Musicbrainz/coverartarchive image retrieval, with these results stuffed at the start.  This will give the option of 1 or more results from Musicbrainz/coverartarchive as standard, and additional results from Bing for those looking for something different (e.g. higher resolution).
 
 #### Musicbrainz and coverartarchive image retrieval examples
 
