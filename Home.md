@@ -17,13 +17,13 @@ For reference, the default configuration will build and debug great within KDeve
 
 ### Future dev notes
 
-Make Bing search available to add extra results if an API key has been entered.
+#### Make Bing search available to add extra results if an API key has been entered.
 
 However, always try and perform a Musicbrainz/coverartarchive image retrieval, with these results stuffed at the start.  This will give the option of 1 or more results from Musicbrainz/coverartarchive as standard, and additional results from Bing for those looking for something different (e.g. higher resolution).
 
-#### Musicbrainz and coverartarchive image retrieval examples
+###### Musicbrainz and coverartarchive image retrieval examples
 
-##### Get the "release-group id" from musicbrainz based on artist and album:
+####### Get the "release-group id" from musicbrainz based on artist and album:
 
     curl -L http://www.musicbrainz.org/ws/2/release/?query=artist:<artist>+release:<album>
 
@@ -35,7 +35,7 @@ The will return lots of stuff, but importantly 0 or more of the following bits:
 
 Get a unique list of all of the "release-group" ids where the type is "Album".
 
-##### Get some cover art urls from the coverartarchive
+####### Get some cover art urls from the coverartarchive
 
 Iterate over all "release-group" ids:
 
@@ -98,3 +98,13 @@ This will return the following kind of thing:
 	}
 
 Retrieve "image" and "small".
+
+##### C Libraries
+
+Would make more sense than parsing results from the standalone APIs.
+
+Some good-looking stuff here:
+
+https://github.com/metabrainz/libmusicbrainz
+
+https://github.com/metabrainz/libcoverart
