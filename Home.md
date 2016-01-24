@@ -4,15 +4,26 @@ Welcome to the audex wiki!
 
     apt-get install cmake libcdparanoia-dev kdemultimedia-dev libkf5kdelibs4support-dev kdelibs5-dev
 
+Build is then per-original Audex wiki:
+
+    cd audex
+    mkdir build
+    cd build
+    cmake -DCMAKE_VERBOSE_MAKEFILE=ON -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=/usr ..
+    make
+    sudo make install
+
+For reference, the default configuration will build and debug great within KDevelop using the built-in CMake support.  To debug, you'll have to prevent forking - so pass `--nofork` as an argument to the built app.
+
 ### Future dev notes
 
 Make Bing search available to add extra results if an API key has been entered.
 
-However, always try and perform a Musicbrainz/coverartarchive image retrieval, with these results stuffed at the stuart.
+However, always try and perform a Musicbrainz/coverartarchive image retrieval, with these results stuffed at the sturt.
 
 #### Musicbrainz and coverartarchive image retrieval examples
 
-##### Get the "release-group id" from musicbrainz
+##### Get the "release-group id" from musicbrainz based on artist and album:
 
     curl -L http://www.musicbrainz.org/ws/2/release/?query=artist:<artist>+release:<album>
 
