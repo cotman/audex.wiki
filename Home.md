@@ -97,7 +97,7 @@ This will return the following kind of thing:
 	  "release": "http:\/\/musicbrainz.org\/release\/4c703590-7386-49ee-854a-a4e54ed00814"
 	}
 
-Retrieve "image" and "small".
+Retrieve `small` for the thumbnail (always 250x250?) and `image` or `large` for the actual cover art (always 500x500?).
 
 ##### C Libraries
 
